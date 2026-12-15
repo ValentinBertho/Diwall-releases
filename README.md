@@ -34,9 +34,11 @@ Tant que l'exe n'est pas signé par un certificat de code, Windows peut afficher
 « Windows a protégé votre ordinateur ». Après avoir vérifié l'empreinte :
 **Informations complémentaires**, puis **Exécuter quand même**.
 
-## Signaler un problème
+## Signaler une erreur de verdict
 
-Les retours se font depuis le site du projet. Merci de ne joindre aucune
+Depuis Diwall : volet de détail de l'élément, « Signaler une erreur ». Le
+formulaire pré-rempli s'ouvre dans les [tickets de ce dépôt](https://github.com/ValentinBertho/Diwall-releases/issues/new?template=contestation.yml)
+(compte GitHub nécessaire). Les tickets sont **publics** : n'y joignez aucune
 donnée personnelle (nom d'utilisateur, chemins de fichiers, captures du
 bureau).
 
